@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Location",
+    "details": "Ranchi, Jharkhand"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call me",
+    "details": "9142082992"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail me",
+    "details": "adarshkhetan77@gmail.com"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "projectName": "GenAI RAG Based Document Q&A",
+    "description": "A Retrieval-Augmented Generation (RAG) system that enables accurate question-answering over user-uploaded documents using vector search and LLM-based reasoning.",
+    "technologies": ["python", "streamlit", "Langchain", "Ollama"],
+    "projectImage": "/images/projects/Genai_rag.png",
+    "gitLink": "https://github.com/Adarsh-Khetan/Gen-AI-RAG-Based-document-Q-A"
+  },
+  {
+    "id": 2,
+    "projectName": "Multi utility Conversational Bot",
+    "description": "An agentic, multi-tool conversational chatbot using LangGraph with conditional workflows, streaming responses, and short-term memory for task-aware interactions.",
+    "technologies": ["python", "Agentic AI", "Streamlit", "LangGraph"],
+    "projectImage": "/images/projects/agentic_bot.png",
+    "gitLink": "https://github.com/Adarsh-Khetan/Multi-utility-Conversational-Bot"
+  },
+  {
+    "id": 3,
+    "projectName": "Advanced Expense Tracker AI powered",
+    "description": "A collaborative task management tool with real-time updates, user authentication, and task tracking features.",
+    "technologies": ["React", "Node.js", "Express", "MongoDB", "Gemini","Cloudinary"],
+    "projectImage": "/images/projects/Expense_tracker.jpeg",
+    "gitLink": "#"
+  },
+  {
+    "id": 4,
+    "projectName": "SMS Spam Classifier",
+    "description": "An SMS spam classifier using NLP and classical machine learning models to distinguish spam from legitimate messages.",
+    "technologies": ["python", "NLP", "Streamlit", "ML models"],
+    "projectImage": "/images/projects/sms_spam.png",
+    "gitLink": "https://github.com/Adarsh-Khetan/SMS_Spam_Classifier"
+  },
+  {
+    "id": 5,
+    "projectName": "Portfolio website",
+    "description": "A responsive portfolio website built with ReactJS and Vite, showcasing projects, skills, and contact information.",
+    "technologies": ["React", "Node.js", "Express", "MongoDB"],
+    "projectImage": "/images/projects/portfolio.png",
+    "gitLink": "#"
+  }
+]
