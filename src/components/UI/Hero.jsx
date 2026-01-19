@@ -11,11 +11,11 @@ const Hero = () => {
                 <div className="hero-content">
 
                     <h1 className="heading-xl">
-                        MERN  STACK  Developer
+                        I am a  Passionate Developer
                     </h1>
 
                     <p className="paragraph">
-                        Hi, I am Adarsh Khetan, a passionate programmer and Web developer.
+                        Hi, I am Adarsh Khetan, a passionate programmer and developer.
                         I am always eager to learn and take on new challenges that help me grow.
                         Welcome to my portfolio website.
                     </p>

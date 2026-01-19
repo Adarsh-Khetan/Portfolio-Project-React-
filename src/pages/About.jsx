@@ -9,10 +9,10 @@ function About() {
 
                 <p className="about-paragraph">
                     I am Adarsh Khetan, a Computer Science Engineering student at BIT Mesra.
-                    I am passionate about problem-solving, web development, and building impactful projects.
+                    I am passionate about problem-solving, web development, AI systems and building impactful projects.
                     I am proficient in C++ and have a strong foundation in Data Structures & Algorithms, which helps me approach challenges
-                    logically and efficiently. Alongside DSA, I have been exploring the full-stack
-                    to build full-stack applications.
+                    logically and efficiently. Alongside DSA, I have been exploring the MERN stack and AI systems like Generative AI, Agentic AI etc 
+                    to build impactful applications.
                 </p>
 
                 <p className="about-paragraph">
